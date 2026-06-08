@@ -1,0 +1,13 @@
+[build]
+  # The app lives in a subdirectory, so build from there.
+  base = "world-cup-for-noobs"
+  command = "npm run build"
+  # Relative to `base`, so this resolves to world-cup-for-noobs/dist
+  publish = "dist"
+
+# Single-page app: serve index.html for any path so deep links / refreshes
+# don't 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
