@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --color-gold-50: #fefdf0;
+  --color-gold-100: #fdfad9;
+  --color-gold-200: #faf1af;
+  --color-gold-300: #f1d96b;
+  --color-gold-500: #e5b823;
+  --color-gold-550: #d9a91d;
+  --color-gold-600: #ca9816;
+  --color-gold-700: #a47313;
+
+  --color-green-500: #009639;
+  --color-green-700: #006b24;
+
+  --color-blue-900: #002f6c;
+  --color-blue-950: #001f4d;
+
+  /* Half-step shades the UI relies on (Tailwind ships only whole steps). */
+  --color-neutral-350: #bcbcbc;
+  --color-neutral-450: #8c8c8c;
+  --color-neutral-455: #898989;
+  --color-neutral-550: #5e5e5e;
+  --color-neutral-750: #333333;
+  --color-neutral-850: #1f1f1f;
+  --color-neutral-855: #1c1c1c;
+  --color-neutral-955: #070707;
+  --color-emerald-550: #0aa376;
+  --color-emerald-750: #0a7a52;
+  --color-sky-450: #22b1f0;
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom scrollbar styling for a premium presentation */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f293d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ca9816;
+}

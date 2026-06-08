@@ -1,0 +1,6 @@
+{
+  "name": "World Cup for Noobs",
+  "description": "An interactive, visual guide that teaches complete beginners the magic, history and rules of the FIFA World Cup — and how to see the beautiful game beyond the ball through an interactive tactical whiteboard (cover shadows, press triggers, off-ball movement and iconic World Cup systems).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
